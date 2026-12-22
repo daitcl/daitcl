@@ -42,6 +42,7 @@
 | **[mihomo](https://github.com/daitcl/mihomo)** | ![stars](https://img.shields.io/github/stars/daitcl/mihomo?style=flat-square&label=%E2%AD%90&color=8a7ca8) | ![Dockerfile](https://img.shields.io/badge/Dockerfile-384d54?style=flat-square&logo=docker&logoColor=white) | 基于 Clash 核心的代理工具镜像，集成 Metacubexd 管理面板，开箱即用的 Web 管理界面。 |
 | **[ablesciSign](https://github.com/daitcl/ablesciSign)** | ![stars](https://img.shields.io/github/stars/daitcl/ablesciSign?style=flat-square&label=%E2%AD%90&color=8a7ca8) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) | 科研通自动签到脚本，支持青龙面板与 GitHub Actions 双平台运行，多账号 + 多渠道通知。 |
 | **[Qt-demo](https://github.com/daitcl/Qt-demo)** | ![stars](https://img.shields.io/github/stars/daitcl/Qt-demo?style=flat-square&label=%E2%AD%90&color=8a7ca8) | ![C++](https://img.shields.io/badge/C++-f34b7d?style=flat-square&logo=cplusplus&logoColor=white) | 个人 Qt 工程合集，含线程安全串口通信管理库等示例，配套系列教程。 |
+| **[Qt5 串口上位机](https://github.com/daitcl/Qt-demo/tree/main/QtSerial)** | ![stars](https://img.shields.io/github/stars/daitcl/Qt-demo?style=flat-square&label=%E2%AD%90&color=8a7ca8) | ![C++](https://img.shields.io/badge/C++-f34b7d?style=flat-square&logo=cplusplus&logoColor=white) | 基于 Qt5 + qmake 的串口上位机 QtSerial，配套 7 篇从零到完成的实战教程。 |
 
 <br />
 
