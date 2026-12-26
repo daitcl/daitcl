@@ -49,12 +49,18 @@
 
 <h3><samp>　文章推荐</samp></h3>
 
-- [Qt6基础教程：多线程串口通信实战](https://daitcc.top/posts/13725773/)
+- [Qt6基础教程：多线程串口通信实战](https://www.daitcc.top/posts/13725773/)
   将串口操作封装进工作线程，通过 SerialManager 对外提供简洁接口，实现串口通信与界面逻辑完全分离。
-- [使用 Github Action 定时签到科研通](https://daitcc.top/posts/4f391d11/)
+- [使用 Github Action 定时签到科研通](https://www.daitcc.top/posts/4f391d11/)
   用 GitHub Actions 实现科研通每日自动签到，支持多账号与多渠道推送通知。
-- [Qt5 串口上位机实战：从零写一个串口助手](https://daitcc.top/topics/qt5-serial/)
+- [Qt5 串口上位机实战：从零写一个串口助手](https://www.daitcc.top/topics/qt5-serial/)
   共 7 篇，从空白工程开始用 Qt5 + qmake 实现串口上位机 QtSerial，覆盖界面搭建、串口封装、多线程收发与 QSS 美化。
+- [Keil MDK 5.xx 下载与安装教程：官方原版 + 国内分流通用](https://www.daitcc.top/posts/f116ef72/)
+  从下载到点亮第一个工程：安装步骤、Pack 离线安装、授权说明与 7 个常见报错处理。
+- [OpenMV IDE 免 Key 提示版：手动编译与打包安装包完整教程](https://www.daitcc.top/posts/822fa52c/)
+  在 Windows 上从官方源码编译 OpenMV IDE，用 Qt 6.12 与 MinGW 工具链打包安装包。
+- [环形缓冲区（Ring Buffer）C 语言实现：空满判断与完整代码](https://www.daitcc.top/posts/f0553402/)
+  从索引回绕、空满判断讲到 2 的幂位运算优化，附可直接使用的 C 语言实现。
 
 <br />
 
